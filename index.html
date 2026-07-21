@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhay &amp; Janvi · Roka · 27 July</title>
+<meta name="description" content="Save the date. The roka of Abhay and Janvi. Monday, 27th July, evening. A private family ceremony.">
+<meta property="og:title" content="Abhay &amp; Janvi · Roka Ceremony">
+<meta property="og:description" content="Save the date. Monday, 27th July, evening. #AbhayKiJaan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4EBD9;
+    --paper-glow:#FBF5E7;
+    --emerald:#0E4A3C;
+    --emerald-soft:#1C6B57;
+    --indigo:#1B2A5B;
+    --madder:#B8503A;
+    --gold:#B08726;
+    --gold-light:#DCBB6A;
+    --ink:#2A2317;
+    --ink-soft:#5C5140;
+
+    --display:"Italiana","Cormorant Garamond",Georgia,serif;
+    --serif:"Cormorant Garamond",Georgia,serif;
+    --util:"Jost","Helvetica Neue",Arial,sans-serif;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:0; z-index:0; pointer-events:none;
+    opacity:.5;
+    background-image:
+      radial-gradient(circle at 20% 15%, rgba(176,135,38,.10), transparent 45%),
+      radial-gradient(circle at 85% 70%, rgba(14,74,60,.08), transparent 40%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E");
+  }
+
+  .wrap{position:relative; z-index:1; max-width:64rem; margin:0 auto; padding:0 1.25rem}
+
+  .eyebrow{
+    font-family:var(--util);
+    font-weight:500;
+    font-size:clamp(.78rem,2.6vw,.9rem);
+    letter-spacing:.4em;
+    text-indent:.4em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0;
+  }
+  .rule{
+    width:1px; height:52px; margin:1.6rem auto;
+    background:linear-gradient(to bottom, transparent, var(--gold), transparent);
+  }
+  .rule.short{height:32px; margin:1rem auto}
+
+  /* ================= HERO ================= */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:3rem 0 3.2rem;
+    text-align:center;
+  }
+
+  /* The frame: SVG border sits behind, text flows normally inside a padded box,
+     so nothing is absolutely positioned and nothing can shift. */
+  .frame{
+    position:relative;
+    width:min(600px,100%);
+    margin:0 auto;
+  }
+  .frame-art{
+    position:absolute; inset:0;
+    width:100%; height:100%;
+    pointer-events:none;
+  }
+  .frame-inner{
+    position:relative;
+    padding:clamp(6.5rem,22vw,9.5rem) clamp(2.2rem,9vw,4.5rem) clamp(6rem,20vw,8.5rem);
+    display:flex; flex-direction:column; align-items:center;
+  }
+
+  .names{
+    font-family:var(--display);
+    font-size:clamp(3rem,13vw,5.2rem);
+    line-height:1;
+    color:var(--emerald);
+    margin:.7rem 0 .4rem;
+  }
+  .names .amp{
+    display:block;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:.38em;
+    color:var(--madder);
+    margin:.14em 0;
+  }
+  .occasion{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:clamp(1.25rem,4.6vw,1.6rem);
+    color:var(--ink-soft);
+    margin:.7rem 0 0;
+  }
+  .tagline{
+    font-family:var(--util);
+    font-weight:500;
+    font-size:clamp(.8rem,3vw,.95rem);
+    letter-spacing:.32em;
+    text-indent:.32em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:1.3rem 0 0;
+    border:0; background:none; cursor:pointer; padding:.4rem .6rem;
+  }
+  .tagline:hover{color:var(--madder)}
+  .tagline:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
+
+  .datebar{
+    margin:2.2rem auto 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:clamp(.8rem,3.5vw,1.6rem);
+    font-family:var(--util);
+    font-weight:500;
+    font-size:clamp(.85rem,3.2vw,1.02rem);
+    letter-spacing:.26em;
+    text-indent:.26em;
+    text-transform:uppercase;
+    color:var(--ink);
+    flex-wrap:wrap;
+    padding:0 1rem;
+  }
+  .datebar .dot{width:4px;height:4px;border-radius:50%;background:var(--gold);flex:none}
+
+  .private-line{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:clamp(1.05rem,3.6vw,1.2rem);
+    color:var(--ink-soft);
+    margin:1.4rem 0 0;
+  }
+
+  .scroll-cue{
+    margin-top:2.6rem;
+    font-family:var(--util); font-size:.72rem; letter-spacing:.34em; text-indent:.34em;
+    text-transform:uppercase; color:var(--ink-soft); opacity:.8;
+    display:flex; flex-direction:column; align-items:center; gap:.5rem;
+    background:none; border:0; cursor:pointer; padding:.5rem;
+  }
+  .scroll-cue span.line{display:block;width:1px;height:26px;background:var(--gold);animation:drip 2.4s ease-in-out infinite}
+  @keyframes drip{0%,100%{transform:scaleY(.4);opacity:.4;transform-origin:top}50%{transform:scaleY(1);opacity:1;transform-origin:top}}
+
+  /* ================= COUNTDOWN ================= */
+  .countdown{padding:4.5rem 0 4rem; text-align:center}
+  .clock{
+    display:flex; justify-content:center; gap:clamp(1.1rem,6vw,3.2rem);
+    margin-top:2rem; flex-wrap:wrap;
+  }
+  .unit{min-width:70px}
+  .unit .n{
+    font-family:var(--display);
+    font-size:clamp(2.6rem,10vw,3.8rem);
+    line-height:1;
+    color:var(--emerald);
+    display:block;
+    font-variant-numeric:tabular-nums;
+  }
+  .unit .l{
+    font-family:var(--util); font-weight:500; font-size:.72rem; letter-spacing:.28em; text-indent:.28em;
+    text-transform:uppercase; color:var(--ink-soft); margin-top:.7rem; display:block;
+  }
+
+  /* ================= LAMPS ================= */
+  .lamps{padding:1rem 0 4rem; text-align:center}
+  .lamp-invite{
+    font-family:var(--serif); font-style:italic;
+    font-size:clamp(1.1rem,3.8vw,1.3rem);
+    color:var(--ink-soft); margin:.9rem auto 0; max-width:30rem;
+  }
+  .lamp-row{display:flex; justify-content:center; gap:clamp(.9rem,4.5vw,2.1rem); margin-top:1.8rem; flex-wrap:wrap}
+  .lamp{
+    background:none; border:0; padding:.4rem; cursor:pointer; line-height:0;
+    border-radius:10px; position:relative;
+    transition:transform .25s ease;
+  }
+  .lamp:hover{transform:translateY(-3px)}
+  .lamp svg{width:clamp(46px,12vw,60px); height:auto}
+  .lamp .flame{opacity:0; transform-origin:50% 100%; transition:opacity .5s ease}
+  .lamp .glow{opacity:0; transition:opacity .6s ease}
+  .lamp.lit .flame{opacity:1; animation:flicker 1.6s ease-in-out infinite}
+  .lamp.lit .glow{opacity:1}
+  @keyframes flicker{0%,100%{transform:scale(1) translateY(0)}50%{transform:scale(1.08) translateY(-1px)}}
+  .lamp:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
+
+  /* pulsing halo on unlit lamps so tapping is obvious */
+  .lamp:not(.lit)::after{
+    content:"";
+    position:absolute; left:50%; top:50%;
+    width:54px; height:54px;
+    transform:translate(-50%,-50%);
+    border:1px solid var(--gold);
+    border-radius:50%;
+    opacity:0;
+    animation:halo 2.8s ease-out infinite;
+    pointer-events:none;
+  }
+  .lamp:nth-child(2):not(.lit)::after{animation-delay:.5s}
+  .lamp:nth-child(3):not(.lit)::after{animation-delay:1s}
+  .lamp:nth-child(4):not(.lit)::after{animation-delay:1.5s}
+  .lamp:nth-child(5):not(.lit)::after{animation-delay:2s}
+  @keyframes halo{
+    0%{opacity:0; transform:translate(-50%,-50%) scale(.7)}
+    35%{opacity:.55}
+    100%{opacity:0; transform:translate(-50%,-50%) scale(1.25)}
+  }
+  .lamp-note{
+    font-family:var(--serif); font-style:italic;
+    font-size:clamp(1rem,3.4vw,1.15rem);
+    color:var(--ink-soft); margin-top:1.5rem; min-height:1.4em;
+  }
+
+  /* ================= NOTE ================= */
+  .note{padding:1rem 0 4.5rem; text-align:center}
+  .note p{
+    font-family:var(--serif);
+    font-size:clamp(1.25rem,4.4vw,1.55rem);
+    line-height:1.8;
+    color:var(--ink-soft);
+    max-width:36rem; margin:1.6rem auto 0;
+  }
+  .note p em{color:var(--emerald); font-style:italic}
+
+  /* ================= ACTIONS ================= */
+  .actions{padding:0 0 5rem; text-align:center}
+  .btn{
+    font-family:var(--util); font-weight:500;
+    font-size:clamp(.8rem,3vw,.9rem);
+    letter-spacing:.26em; text-indent:.26em; text-transform:uppercase;
+    padding:1.15rem 2.2rem; border-radius:999px; cursor:pointer;
+    border:1px solid var(--emerald);
+    background:var(--emerald); color:var(--paper);
+    transition:background .25s ease, transform .25s ease;
+    margin-top:1.8rem;
+  }
+  .btn:hover{background:var(--emerald-soft); transform:translateY(-2px)}
+  .btn:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
+
+  /* ================= FOOTER ================= */
+  footer{
+    text-align:center; padding:3rem 1.25rem 3.5rem;
+    border-top:1px solid rgba(176,135,38,.28);
+  }
+  .foot-tag{
+    font-family:var(--util); font-weight:500;
+    font-size:clamp(.85rem,3.2vw,1rem);
+    letter-spacing:.3em; text-indent:.3em; color:var(--gold);
+    text-transform:uppercase; margin:0;
+  }
+  .fine{
+    font-family:var(--serif); font-style:italic; color:var(--ink-soft);
+    font-size:clamp(1rem,3.4vw,1.1rem); margin:1rem 0 0;
+  }
+
+  /* ================= PETALS ================= */
+  .petal{
+    position:fixed; top:-6vh; z-index:0; pointer-events:none;
+    opacity:0; will-change:transform;
+  }
+  @keyframes fall{
+    0%{opacity:0; transform:translate3d(0,0,0) rotate(0deg)}
+    12%{opacity:.7}
+    100%{opacity:0; transform:translate3d(var(--dx),108vh,0) rotate(var(--spin))}
+  }
+
+  /* ================= REVEAL ================= */
+  .reveal{opacity:0; transform:translateY(22px); transition:opacity 1s ease, transform 1s ease}
+  .reveal.in{opacity:1; transform:none}
+
+  .peacock{transform-origin:center bottom; animation:sway 7s ease-in-out infinite}
+  .peacock.right{animation-delay:-3.5s}
+  @keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none !important; transition-duration:.01ms !important}
+    .reveal{opacity:1; transform:none}
+    html{scroll-behavior:auto}
+    .lamp:not(.lit)::after{opacity:.35; animation:none}
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="frame">
+      <!-- Ornate Pichwai frame, drawn as a border so the centre stays clear for text -->
+      <svg class="frame-art" viewBox="0 0 600 860" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldline" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#DCBB6A"/>
+            <stop offset="50%" stop-color="#B08726"/>
+            <stop offset="100%" stop-color="#DCBB6A"/>
+          </linearGradient>
+          <g id="feather">
+            <ellipse cx="0" cy="-52" rx="8.5" ry="19" fill="#0E4A3C" opacity=".92"/>
+            <ellipse cx="0" cy="-54" rx="4.6" ry="9.5" fill="#B8503A" opacity=".85"/>
+            <circle cx="0" cy="-54" r="2.4" fill="#DCBB6A"/>
+            <path d="M0 0 L0 -35" stroke="#1C6B57" stroke-width="1.3" fill="none"/>
+            <path d="M-3 -12 L0 -16 L3 -12 M-4 -22 L0 -26 L4 -22" stroke="#1C6B57" stroke-width=".7" fill="none" opacity=".7"/>
+          </g>
+          <g id="lotus">
+            <path d="M0 0 C-14 -6 -20 -18 -18 -28 C-9 -24 -2 -14 0 -4 C2 -14 9 -24 18 -28 C20 -18 14 -6 0 0Z" fill="#B8503A" opacity=".8"/>
+            <path d="M0 -2 C-9 -10 -11 -22 -8 -30 C-3 -24 0 -14 0 -6 C0 -14 3 -24 8 -30 C11 -22 9 -10 0 -2Z" fill="#DCBB6A" opacity=".85"/>
+            <circle cx="0" cy="-14" r="1.8" fill="#B08726"/>
+          </g>
+          <g id="bud">
+            <path d="M0 0 C-5 -4 -6 -11 -4 -16 C-1 -12 1 -6 0 0 C1 -6 3 -12 4 -16 C6 -11 5 -4 0 0Z" fill="#B8503A" opacity=".7"/>
+          </g>
+          <!-- little paisley -->
+          <g id="paisley">
+            <path d="M0 0 C-9 -2 -13 -11 -9 -19 C-5 -26 4 -27 9 -21 C13 -16 12 -8 5 -3 C9 -6 12 -10 12 -15" fill="none" stroke="#B08726" stroke-width="1.1"/>
+            <circle cx="-1" cy="-13" r="1.6" fill="#B8503A" opacity=".8"/>
+          </g>
+          <!-- climbing vine segment (60px tall) -->
+          <g id="vine">
+            <path d="M0 0 C7 -10 -7 -20 0 -30 C7 -40 -7 -50 0 -60" fill="none" stroke="#1C6B57" stroke-width="1.4"/>
+            <path d="M2 -12 C8 -14 11 -20 9 -25 C4 -23 2 -17 2 -12Z" fill="#1C6B57" opacity=".85"/>
+            <path d="M-2 -42 C-8 -44 -11 -50 -9 -55 C-4 -53 -2 -47 -2 -42Z" fill="#1C6B57" opacity=".85"/>
+            <circle cx="4" cy="-30" r="2.3" fill="#B8503A" opacity=".85"/>
+            <circle cx="-4" cy="-56" r="1.8" fill="#DCBB6A"/>
+          </g>
+          <!-- scallop for the arch fringe -->
+          <g id="scallop">
+            <path d="M-8 0 Q0 -9 8 0" fill="none" stroke="#B08726" stroke-width=".9"/>
+            <circle cx="0" cy="-1.5" r="1.1" fill="#B8503A" opacity=".8"/>
+          </g>
+        </defs>
+
+        <!-- ===== outer double frame ===== -->
+        <rect x="14" y="14" width="572" height="832" fill="none" stroke="url(#goldline)" stroke-width="2.4"/>
+        <rect x="26" y="26" width="548" height="808" fill="none" stroke="#B08726" stroke-width=".8" opacity=".55"/>
+
+        <!-- corner paisleys -->
+        <use href="#paisley" transform="translate(48,64)"/>
+        <use href="#paisley" transform="translate(552,64) scale(-1,1)"/>
+        <use href="#paisley" transform="translate(48,812) scale(1,-1)"/>
+        <use href="#paisley" transform="translate(552,812) scale(-1,-1)"/>
+
+        <!-- ===== cusped arch across the top ===== -->
+        <path d="M40 240
+                 Q40 150 95 105
+                 Q125 80 140 100 Q155 68 180 88 Q202 54 230 78
+                 Q252 50 275 72 Q300 46 300 46
+                 Q300 46 325 72 Q348 50 370 78 Q398 54 420 88 Q445 68 460 100
+                 Q475 80 505 105 Q560 150 560 240"
+              fill="none" stroke="url(#goldline)" stroke-width="2.2"/>
+        <path d="M52 240
+                 Q52 158 103 116
+                 Q130 93 144 111 Q158 82 181 100 Q203 68 229 90
+                 Q251 64 273 84 Q300 60 300 60
+                 Q300 60 327 84 Q349 64 371 90 Q397 68 419 100 Q442 82 456 111
+                 Q470 93 497 116 Q548 158 548 240"
+              fill="none" stroke="#B08726" stroke-width=".8" opacity=".55"/>
+
+        <!-- scalloped fringe hanging from the inner arch -->
+        <use href="#scallop" transform="translate(120,128)"/>
+        <use href="#scallop" transform="translate(150,108)"/>
+        <use href="#scallop" transform="translate(180,94)"/>
+        <use href="#scallop" transform="translate(210,82)"/>
+        <use href="#scallop" transform="translate(240,74)"/>
+        <use href="#scallop" transform="translate(270,68)"/>
+        <use href="#scallop" transform="translate(300,66)"/>
+        <use href="#scallop" transform="translate(330,68)"/>
+        <use href="#scallop" transform="translate(360,74)"/>
+        <use href="#scallop" transform="translate(390,82)"/>
+        <use href="#scallop" transform="translate(420,94)"/>
+        <use href="#scallop" transform="translate(450,108)"/>
+        <use href="#scallop" transform="translate(480,128)"/>
+
+        <!-- crown lotus + buds at the apex -->
+        <g transform="translate(300,44) scale(1.25)"><use href="#lotus"/></g>
+        <use href="#bud" transform="translate(268,46) rotate(-25)"/>
+        <use href="#bud" transform="translate(332,46) rotate(25) scale(-1,1)"/>
+
+        <!-- ===== climbing vines down both sides ===== -->
+        <g>
+          <use href="#vine" transform="translate(40,330)"/>
+          <use href="#vine" transform="translate(40,390)"/>
+          <use href="#vine" transform="translate(40,450)"/>
+          <use href="#vine" transform="translate(40,510)"/>
+          <use href="#vine" transform="translate(40,570)"/>
+          <use href="#vine" transform="translate(40,630)"/>
+          <use href="#lotus" transform="translate(40,268) scale(.8)"/>
+        </g>
+        <g>
+          <use href="#vine" transform="translate(560,330) scale(-1,1)"/>
+          <use href="#vine" transform="translate(560,390) scale(-1,1)"/>
+          <use href="#vine" transform="translate(560,450) scale(-1,1)"/>
+          <use href="#vine" transform="translate(560,510) scale(-1,1)"/>
+          <use href="#vine" transform="translate(560,570) scale(-1,1)"/>
+          <use href="#vine" transform="translate(560,630) scale(-1,1)"/>
+          <use href="#lotus" transform="translate(560,268) scale(.8)"/>
+        </g>
+
+        <!-- ===== base: pond, peacocks, lotuses ===== -->
+        <path d="M40 700 H560" stroke="#B08726" stroke-width=".9" opacity=".55"/>
+        <path d="M40 712 Q70 704 100 712 T160 712 T220 712 T280 712 T340 712 T400 712 T460 712 T520 712 T560 712"
+              fill="none" stroke="#1C6B57" stroke-width=".8" opacity=".4"/>
+
+        <!-- left peacock -->
+        <g class="peacock left" transform="translate(120,690)">
+          <g transform="scale(.78)">
+            <g opacity=".95">
+              <use href="#feather" transform="rotate(-56)"/>
+              <use href="#feather" transform="rotate(-42)"/>
+              <use href="#feather" transform="rotate(-28)"/>
+              <use href="#feather" transform="rotate(-14)"/>
+              <use href="#feather" transform="rotate(0)"/>
+              <use href="#feather" transform="rotate(14)"/>
+            </g>
+            <path d="M0 0 C-16 -4 -24 -22 -18 -40 C-13 -55 2 -62 12 -56 C22 -50 22 -30 14 -14 C10 -6 6 -1 0 0Z" fill="#1B2A5B"/>
+            <path d="M-14 -34 C-8 -38 -2 -36 0 -30 M-12 -22 C-6 -26 0 -24 2 -18" stroke="#DCBB6A" stroke-width=".8" fill="none" opacity=".7"/>
+            <path d="M8 -52 C10 -66 8 -80 14 -90 C19 -98 30 -98 33 -90 C36 -82 30 -74 26 -70 C20 -64 14 -58 12 -52Z" fill="#1C6B57"/>
+            <circle cx="30" cy="-92" r="7.5" fill="#1C6B57"/>
+            <circle cx="33" cy="-94" r="1.6" fill="#F4EBD9"/>
+            <path d="M37 -92 L47 -89 L37 -87Z" fill="#DCBB6A"/>
+            <path d="M29 -101 L27 -110 M33 -101 L34 -111 M25 -100 L21 -108" stroke="#B08726" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+            <circle cx="27" cy="-110" r="1.3" fill="#B8503A"/>
+            <circle cx="34" cy="-111" r="1.3" fill="#B8503A"/>
+            <circle cx="21" cy="-108" r="1.3" fill="#B8503A"/>
+            <path d="M-2 0 L-2 12 M4 0 L4 12" stroke="#B08726" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- right peacock -->
+        <g class="peacock right" transform="translate(480,690) scale(-1,1)">
+          <g transform="scale(.78)">
+            <g opacity=".95">
+              <use href="#feather" transform="rotate(-56)"/>
+              <use href="#feather" transform="rotate(-42)"/>
+              <use href="#feather" transform="rotate(-28)"/>
+              <use href="#feather" transform="rotate(-14)"/>
+              <use href="#feather" transform="rotate(0)"/>
+              <use href="#feather" transform="rotate(14)"/>
+            </g>
+            <path d="M0 0 C-16 -4 -24 -22 -18 -40 C-13 -55 2 -62 12 -56 C22 -50 22 -30 14 -14 C10 -6 6 -1 0 0Z" fill="#1B2A5B"/>
+            <path d="M-14 -34 C-8 -38 -2 -36 0 -30 M-12 -22 C-6 -26 0 -24 2 -18" stroke="#DCBB6A" stroke-width=".8" fill="none" opacity=".7"/>
+            <path d="M8 -52 C10 -66 8 -80 14 -90 C19 -98 30 -98 33 -90 C36 -82 30 -74 26 -70 C20 -64 14 -58 12 -52Z" fill="#1C6B57"/>
+            <circle cx="30" cy="-92" r="7.5" fill="#1C6B57"/>
+            <circle cx="33" cy="-94" r="1.6" fill="#F4EBD9"/>
+            <path d="M37 -92 L47 -89 L37 -87Z" fill="#DCBB6A"/>
+            <path d="M29 -101 L27 -110 M33 -101 L34 -111 M25 -100 L21 -108" stroke="#B08726" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+            <circle cx="27" cy="-110" r="1.3" fill="#B8503A"/>
+            <circle cx="34" cy="-111" r="1.3" fill="#B8503A"/>
+            <circle cx="21" cy="-108" r="1.3" fill="#B8503A"/>
+            <path d="M-2 0 L-2 12 M4 0 L4 12" stroke="#B08726" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- centre lotus trio in the pond -->
+        <g transform="translate(300,694)"><use href="#lotus"/></g>
+        <g transform="translate(252,696) scale(.75)"><use href="#lotus"/></g>
+        <g transform="translate(348,696) scale(.75)"><use href="#lotus"/></g>
+        <use href="#bud" transform="translate(226,694) rotate(-15)"/>
+        <use href="#bud" transform="translate(374,694) rotate(15) scale(-1,1)"/>
+        <path d="M270 700 C278 688 292 686 300 692 M330 700 C322 688 308 686 300 692" stroke="#1C6B57" stroke-width="1" fill="none" opacity=".7"/>
+
+        <!-- hanging buds inside side margins -->
+        <use href="#bud" transform="translate(78,250) rotate(180)"/>
+        <use href="#bud" transform="translate(522,250) rotate(180)"/>
+      </svg>
+
+      <div class="frame-inner">
+        <p class="eyebrow">Save the Date</p>
+        <h1 class="names">Abhay<span class="amp">&amp;</span>Janvi</h1>
+        <p class="occasion">are having their roka</p>
+        <button class="tagline" id="tagBtn" title="Tap to copy">#AbhayKiJaan</button>
+      </div>
+    </div>
+
+    <div class="datebar">
+      <span>Monday</span>
+      <span class="dot"></span>
+      <span>27 July 2026</span>
+      <span class="dot"></span>
+      <span>Evening</span>
+    </div>
+
+    <p class="private-line">A private ceremony, family only.</p>
+
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll to details">
+      <span class="line"></span>
+      More
+    </button>
+  </section>
+
+  <!-- ================= COUNTDOWN ================= -->
+  <section class="countdown reveal" id="details">
+    <p class="eyebrow">Counting down</p>
+    <div class="rule short"></div>
+    <div class="clock" id="clock" aria-live="polite">
+      <div class="unit"><span class="n" id="d">00</span><span class="l">Days</span></div>
+      <div class="unit"><span class="n" id="h">00</span><span class="l">Hours</span></div>
+      <div class="unit"><span class="n" id="m">00</span><span class="l">Minutes</span></div>
+      <div class="unit"><span class="n" id="s">00</span><span class="l">Seconds</span></div>
+    </div>
+  </section>
+
+  <!-- ================= LAMPS ================= -->
+  <section class="lamps reveal">
+    <p class="eyebrow">Send your blessings</p>
+    <p class="lamp-invite">Tap a diya to light it for us.</p>
+    <div class="lamp-row" id="lampRow"></div>
+    <p class="lamp-note" id="lampNote"></p>
+  </section>
+
+  <!-- ================= NOTE ================= -->
+  <section class="note reveal">
+    <div class="rule"></div>
+    <p>
+      A roka is where two families say yes out loud. Ours is a small evening,
+      just family, and we would love yours among them.
+      <em>The formal invitation, with venue and timings, follows soon.</em>
+    </p>
+  </section>
+
+  <!-- ================= ACTIONS ================= -->
+  <section class="actions reveal">
+    <p class="eyebrow">Keep the evening free</p>
+    <button class="btn" id="calBtn">Add to calendar</button>
+  </section>
+
+</main>
+
+<footer>
+  <p class="foot-tag">#AbhayKiJaan</p>
+  <p class="fine">Monday, 27th July · Evening</p>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- countdown ---------- */
+  var target = new Date("2026-07-27T18:30:00+05:30").getTime();
+  var el = {d:document.getElementById("d"), h:document.getElementById("h"),
+            m:document.getElementById("m"), s:document.getElementById("s")};
+  function pad(n){ return String(n).padStart(2,"0"); }
+  function tick(){
+    var diff = target - Date.now();
+    if(diff <= 0){
+      document.getElementById("clock").innerHTML =
+        '<div class="unit" style="min-width:auto"><span class="n">Today</span>' +
+        '<span class="l">See you this evening</span></div>';
+      clearInterval(timer);
+      return;
+    }
+    var sec = Math.floor(diff/1000);
+    el.d.textContent = pad(Math.floor(sec/86400));
+    el.h.textContent = pad(Math.floor(sec%86400/3600));
+    el.m.textContent = pad(Math.floor(sec%3600/60));
+    el.s.textContent = pad(sec%60);
+  }
+  tick();
+  var timer = setInterval(tick, 1000);
+
+  /* ---------- diyas ---------- */
+  var lampSVG =
+    '<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+      '<ellipse class="glow" cx="30" cy="24" rx="18" ry="18" fill="#DCBB6A" opacity="0"/>' +
+      '<g class="flame">' +
+        '<path d="M30 12 C36 20 34 30 30 32 C26 30 24 20 30 12Z" fill="#DCBB6A"/>' +
+        '<path d="M30 19 C33 24 32 29 30 30 C28 29 27 24 30 19Z" fill="#B8503A"/>' +
+      '</g>' +
+      '<path d="M12 38 C12 34 20 32 30 32 C40 32 48 34 48 38 C48 45 40 50 30 50 C20 50 12 45 12 38Z" fill="#B8503A"/>' +
+      '<path d="M12 38 C20 42 40 42 48 38" stroke="#B08726" stroke-width="1.4" fill="none"/>' +
+      '<path d="M18 45 C24 47 36 47 42 45" stroke="#DCBB6A" stroke-width="1" fill="none" opacity=".6"/>' +
+    '</svg>';
+
+  var row = document.getElementById("lampRow");
+  var note = document.getElementById("lampNote");
+  var messages = [
+    "One diya lit.",
+    "Two diyas lit.",
+    "Three diyas lit.",
+    "Four diyas lit.",
+    "All five lit. Thank you for the blessings."
+  ];
+  for(var i=0;i<5;i++){
+    var b = document.createElement("button");
+    b.className = "lamp";
+    b.type = "button";
+    b.setAttribute("aria-label","Light diya " + (i+1));
+    b.setAttribute("aria-pressed","false");
+    b.innerHTML = lampSVG;
+    row.appendChild(b);
+  }
+  row.addEventListener("click", function(e){
+    var btn = e.target.closest(".lamp");
+    if(!btn) return;
+    var lit = btn.classList.toggle("lit");
+    btn.setAttribute("aria-pressed", lit ? "true" : "false");
+    var n = row.querySelectorAll(".lamp.lit").length;
+    note.textContent = n === 0 ? "" : messages[n-1];
+  });
+
+  /* ---------- add to calendar ---------- */
+  document.getElementById("calBtn").addEventListener("click", function(){
+    var btn = this;
+    var ics = [
+      "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Roka//EN","CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT",
+      "UID:roka-abhay-janvi-2026@invite",
+      "DTSTAMP:20260719T000000Z",
+      "DTSTART;TZID=Asia/Kolkata:20260727T183000",
+      "DTEND;TZID=Asia/Kolkata:20260727T223000",
+      "SUMMARY:Roka Ceremony of Abhay and Janvi",
+      "DESCRIPTION:Private family ceremony. Venue and timings to follow with the formal invitation. #AbhayKiJaan",
+      "END:VEVENT","END:VCALENDAR"
+    ].join("\r\n");
+    var blob = new Blob([ics], {type:"text/calendar;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "abhay-janvi-roka.ics";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+    btn.textContent = "Saved to calendar";
+    setTimeout(function(){ btn.textContent = "Add to calendar"; }, 2200);
+  });
+
+  /* ---------- hashtag copy ---------- */
+  var tagBtn = document.getElementById("tagBtn");
+  tagBtn.addEventListener("click", function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText("#AbhayKiJaan").then(function(){
+        tagBtn.textContent = "Copied";
+        setTimeout(function(){ tagBtn.textContent = "#AbhayKiJaan"; }, 1800);
+      }, function(){});
+    }
+  });
+
+  /* ---------- scroll cue ---------- */
+  document.getElementById("scrollCue").addEventListener("click", function(){
+    document.getElementById("details").scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"center"});
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var items = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:.18});
+    items.forEach(function(n){ io.observe(n); });
+  } else {
+    items.forEach(function(n){ n.classList.add("in"); });
+  }
+
+  /* ---------- falling petals ---------- */
+  if(!reduce){
+    var petalSVG = '<svg width="16" height="16" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">' +
+      '<path d="M10 1 C15 6 15 14 10 19 C5 14 5 6 10 1Z" fill="COLOR"/></svg>';
+    var colors = ["#DCBB6A","#B8503A","#1C6B57"];
+    function petal(){
+      var d = document.createElement("div");
+      d.className = "petal";
+      d.innerHTML = petalSVG.replace("COLOR", colors[Math.floor(Math.random()*colors.length)]);
+      var dur = 11 + Math.random()*9;
+      d.style.left = (Math.random()*100) + "vw";
+      d.style.setProperty("--dx", (Math.random()*140 - 70) + "px");
+      d.style.setProperty("--spin", (Math.random()*720 - 360) + "deg");
+      d.style.animation = "fall " + dur + "s linear forwards";
+      d.style.opacity = .5 + Math.random()*.3;
+      document.body.appendChild(d);
+      setTimeout(function(){ d.remove(); }, dur*1000 + 200);
+    }
+    for(var k=0;k<6;k++) setTimeout(petal, k*1400);
+    setInterval(petal, 2600);
+  }
+})();
+</script>
+</body>
+</html>
